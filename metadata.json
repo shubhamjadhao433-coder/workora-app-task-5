@@ -1,0 +1,5 @@
+{
+  "name": "Rain Check",
+  "description": "A 16-day weather forecast for eight cities in India from the free Open-Meteo API, with offline saved forecast support.",
+  "requestFramePermissions": []
+}
